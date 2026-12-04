@@ -1,4 +1,4 @@
-# Spotify Client Patcher (Rust)
+# GV Client Patcher (Rust)
 
 A lightweight, standalone Windows patcher and modder for the desktop Spotify client, written in Rust. It injects custom CSS and JavaScript directly into the Spotify UI (`xpui.spa`), enabling custom themes, UI tweaks, and ad-banner removal without external runtime dependencies.
 
